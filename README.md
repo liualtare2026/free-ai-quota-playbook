@@ -1,10 +1,34 @@
-# Free AI Quota Playbook · 免费 AI 额度经营手册
+# 🆓 Free AI Quota Playbook · 免费 AI 额度经营手册
 
-> 别在灰产里找最便宜的会员。把免费额度当资产经营——这是更便宜、更稳、不会封号的策略。
->
-> Don't hunt for the cheapest grey-market AI subscription. Treat free quotas as assets to manage. It's cheaper, safer, and your account survives.
+### 别买灰产 AI 会员。把免费额度当资产经营——更便宜、更稳、不会封号。
+
+> Don't hunt for the cheapest grey-market AI subscription. Treat free quotas as assets to manage — it's cheaper, safer, and your account survives.
+
+![License](https://img.shields.io/badge/license-MIT-green) ![Cost](https://img.shields.io/badge/cost-%240%20to%20start-blue) ![Language](https://img.shields.io/badge/docs-中文%20%7C%20English-orange)
 
 很多人为了省 AI 会员费，去发卡网买共享号、代充、成品号。结果通常是：用几天被封号、订阅被官方撤销、卖家跑路无售后。**这份手册给另一条路：三层策略，从免费额度到正版订阅，每一层都合法。**
+
+Many people buy shared accounts or grey-market top-ups to save on AI subscriptions — then get banned, lose the subscription, or watch the seller vanish. **This playbook offers a legal alternative: a three-layer strategy from free quotas to a legitimate subscription.**
+
+---
+
+## 📑 目录 Contents
+
+- [⚡ 快速开始（10 分钟）](#-快速开始10-分钟)
+- [第一层：免费额度分流（不花钱）](#第一层免费额度分流不花钱)
+- [第二层：官方渠道捡漏（合法便宜）](#第二层官方渠道捡漏合法便宜)
+- [第三层：赚钱买正版（最稳）](#第三层赚钱买正版最稳)
+- [🚫 明确不走的路](#-明确不走的路)
+- [📒 额度账本模板](#-额度账本模板)
+- [🤝 贡献](#-贡献)
+
+## ⚡ 快速开始（10 分钟）
+
+1. **列任务**：把你每周用 AI 做的事列出来（搜索、文案、配音、图片、视频、代码……）。
+2. **对渠道**：按下面第一层的表，给每类任务找一个免费渠道，先小额实测——额度数字以控制台为准，宣传数字不算数。
+3. **建账本**：复制 [`quota-ledger.md`](quota-ledger.md)，把每个渠道的余额、重置日、到期日记下来。
+4. **设提醒**：到期前 3 天、重置日当天各一个提醒。免费额度最大的浪费不是不够用，是过期了才发现。
+5. **守红线**：不绑卡、不开自动充值、不把主力 Key 放进任何聚合工具。
 
 ## 第一层：免费额度分流（不花钱）
 
@@ -18,12 +42,12 @@
 | 模型 API | AMD Token Factory 等开发者计划 | 注册关联即送额度，免费档注意限流（429） |
 | GPU 算力 | 魔搭 × AMD 开发者计划、Kaggle、Colab | 开发者激励常送几十到上百小时 GPU，够部署开源模型批量出图 |
 
-**关键动作：建额度账本。** 免费额度最大的浪费不是不够用，是过期了才发现。每一项记清：余额、重置日、到期日、用途。模板见 [`quota-ledger.md`](quota-ledger.md)。快过期的提前用掉，重置日到了及时领新的。
+> ⚠️ 表中渠道为示例，额度政策随时变化，使用前请到各平台控制台核实最新数字与条款。免费聚合类工具请勿放入主力 API Key。
 
 **路由原则：**
 1. 能走免费 API 的任务，不烧付费额度（查资料、批量文案、转写、嵌入）。
 2. 付费额度只留给免费渠道做不好的事（高质量生图、复杂推理、视频生成）。
-3. 每个免费渠道先小额实测：额度数字以控制台为准，宣传数字不算数；确认不绑卡、不自动充值再长期用。
+3. 每个免费渠道先小额实测：确认不绑卡、不自动充值再长期用。
 
 ## 第二层：官方渠道捡漏（合法便宜）
 
@@ -37,22 +61,32 @@
 
 免费额度是启动资金，不是终点。用 AI 做出能卖的东西（素材、文案、自动化服务），接到一单就够买一个月正版订阅，剩下的都是利润。正版订阅买的是稳定、售后和不封号——对靠它赚钱的人，这三样最值钱。
 
-## 明确不走的路 🚫
+## 🚫 明确不走的路
 
 - **发卡网共享号 / 代充 / 成品号**：来源多为盗刷、黑卡、多人拼车，封号和掉订阅是常态，付款无保障。
 - **跨区地区价订阅**：违反服务条款，查到封号，省的钱不够赔账号。
 - **批量注册薅试用**：违反条款，且浪费时间维护一堆小号。
 - **非官方接口包装网页版**（把 AI 网页版包成 API 的工具）：账号风险自担，官方一封一个准。
 
-省小钱、丢账号，是最贵的省法。
+**省小钱、丢账号，是最贵的省法。**
 
-## 额度账本模板
+## 📒 额度账本模板
 
 见 [`quota-ledger.md`](quota-ledger.md)，复制一份改成你自己的，每周更新一次即可。配合定时提醒（到期前 3 天、重置日当天），免费额度利用率能从"想起来才用"变成"系统化经营"。
 
-## 贡献
+## 🤝 贡献
 
-欢迎 PR 补充你实测过的免费渠道：请注明额度数字的来源（控制台截图或官方文档）、是否绑卡、到期规则。宣传口径和实测不符的，标注实测值。
+欢迎 PR 补充你**实测过**的免费渠道，请注明：
+- 额度数字的来源（控制台截图或官方文档链接）
+- 是否绑卡、是否自动充值
+- 到期 / 重置规则
+- 宣传口径与实测不符时，标注实测值
+
+## ⭐ 觉得有用就点个 Star
+
+这份手册会随实测新渠道持续更新。Star 一下，下次找免费额度时不迷路，也能让更多人避开灰产的坑。
+
+**⭐ Star this repo if it saved you money — and share it with someone about to buy a grey-market account.**
 
 ## License
 
